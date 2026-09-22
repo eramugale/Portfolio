@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eram Paulo S. Ugale | Data Science Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #050505; 
+      color: #e5e5e5;
+    }
+    
+    .text-white {
+      text-shadow: 
+        0 0 5px rgba(255, 255, 255, 0.6), 
+        0 0 15px rgba(255, 255, 255, 0.2);
+    }
+
+    input, textarea, button {
+      text-shadow: none !important;
+    }
+
+    .tech-pill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+    
+    .tech-pill:hover {
+      background: rgba(59, 130, 246, 0.15);
+      border-color: rgba(59, 130, 246, 0.5);
+      color: #60a5fa;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0a0a0a; }
+    ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+  <!-- Interactive Mouse Glow Background -->
+  <div id="mouse-glow" class="pointer-events-none fixed inset-0 z-0 transition-opacity duration-300"></div>
+
+  <!-- Main Content Wrapper (keeps content above the glow) -->
+  <div class="relative z-10">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-[#050505]/80 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="text-xl font-bold tracking-tighter text-white">EU<span class="text-blue-500">.</span></a>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+          <a href="#about" class="hover:text-white transition">About Me</a>
+          <a href="#projects" class="hover:text-white transition">Projects</a>
+          <a href="#credentials" class="hover:text-white transition">Credentials</a>
+          <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 px-6 max-w-6xl mx-auto fade-in">
+      
+      <!-- Availability Badge -->
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-500/10 border border-green-500/20 text-green-400 text-xs font-medium mb-8">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+        </span>
+        Available for opportunities
+      </div>
+
+      <!-- Flex container for Text (Left) and Image (Right) -->
+      <div class="flex flex-col-reverse md:flex-row md:items-center justify-between gap-12 mb-16">
+        
+        <!-- Text Block (Name and Title) -->
+        <div class="flex-1">
+          <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-4">
+            Eram Paulo S. Ugale
+          </h1>
+          <h2 class="text-xl md:text-2xl text-blue-400 font-medium">Data Science Student</h2>
+        </div>
+
+        <!-- LARGE Profile Image (Right side on desktop) -->
+        <img src="K6-RM4QY.jpg" alt="Eram Paulo S. Ugale" class="w-56 h-56 md:w-80 md:h-80 rounded-2xl object-cover border border-white/10 shadow-2xl shrink-0">
+        
+      </div>
+      
+      <!-- 2-Column Layout: Text/Stats (Left) & Core Stack (Right) -->
+      <div class="grid md:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+        
+        <!-- Left Side: Intro Text & Stats Row -->
+        <div class="md:col-span-7 lg:col-span-8 flex flex-col justify-between">
+          <p class="text-gray-400 leading-relaxed mb-8">
+            I'm currently an undergraduate Computer Science student specializing in Data Science at the FEU Institute of Technology. I blend analytical precision with programming to build scalable data solutions and predictive models.
+          </p>
+          
+          <!-- Stats Row -->
+          <div class="grid grid-cols-3 gap-4 border-t border-white/10 pt-6 h-full">
+            
+            <div class="flex flex-col h-full">
+              <div class="text-lg lg:text-xl font-bold text-white mb-4 leading-tight">FEU Institute of Technology</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wider mt-auto">University</div>
+            </div>
+            
+            <div class="flex flex-col h-full">
+              <div class="text-lg lg:text-xl font-bold text-white mb-4 leading-tight">3rd Year</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wider mt-auto">Year Level</div>
+            </div>
+            
+            <div class="flex flex-col h-full">
+              <div class="text-lg lg:text-xl font-bold text-white mb-4 leading-tight">BS Computer Science with Specialization in Data Science</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wider mt-auto">Course</div>
+            </div>
+            
+          </div>
+        </div>
+
+        <!-- Right Side: Tech Stack Display -->
+        <div class="md:col-span-5 lg:col-span-4 bg-[#121212] p-8 rounded-2xl border border-white/5 shadow-xl flex flex-col h-full">
+          <h3 class="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-6">Core Stack</h3>
+          
+          <!-- mt-auto and mb-auto centers the pills vertically inside the squarish box -->
+          <div class="flex flex-wrap gap-3 mt-auto mb-auto">
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">Python</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">Pandas</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">NumPy</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">Jupyter</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">MATLAB</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">Lua</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">C++</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">Git</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">HTML</span>
+            <span class="tech-pill px-4 py-2 rounded-lg text-sm">CSS</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Section (Single Project Layout) -->
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto fade-in">
+      <h2 class="text-3xl font-bold text-white mb-10 border-b border-white/10 pb-4">Featured Works</h2>
+      
+      <!-- Single Project Card (No Carousel) -->
+      <div class="bg-[#121212] border border-white/5 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row gap-8 items-center shadow-2xl transition hover:border-white/10 group">
+        
+        <!-- Text Side -->
+        <div class="md:w-1/2">
+          <h3 class="text-3xl font-bold text-white mb-4 group-hover:text-blue-400 transition">XoCompass</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            A SARIMAX Decision-Support Model built for KJS International Travel Agency. It forecasts demand and segments markets to optimize travel planning strategies using time-series analysis.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="tech-pill px-3 py-1 rounded text-xs">Python</span>
+            <span class="tech-pill px-3 py-1 rounded text-xs">Pandas</span>
+            <span class="tech-pill px-3 py-1 rounded text-xs">SARIMAX</span>
+          </div>
+        </div>
+        
+        <!-- Image Side -->
+        <div class="md:w-1/2 w-full aspect-video rounded-lg border border-white/10 shadow-lg bg-[#1a1a1a] overflow-hidden relative">
+          
+          <!-- Fallback Placeholder Icon (Shows if image is missing) -->
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-zinc-600">
+            <i class="fas fa-image text-4xl mb-2"></i>
+            <span class="text-xs">Add KJSimg.jpg to folder</span>
+          </div>
+
+          <!-- Put your project screenshot file name in the src="" below -->
+          <img src="KJSimg.jpg" alt="XoCompass Project" class="relative z-10 w-full h-full object-cover transform group-hover:scale-105 transition duration-500" onerror="this.style.display='none'">
+          
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="py-20 px-6 max-w-6xl mx-auto fade-in">
+      <h2 class="text-3xl font-bold text-white mb-10 border-b border-white/10 pb-4">Credentials & Certifications</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Certificate Card 1 -->
+        <a href="Cert1.pdf" target="_blank" class="bg-[#121212] border border-white/5 p-4 rounded-xl hover:bg-white/5 hover:border-blue-500/50 transition block group flex flex-col h-full">
+          <div class="overflow-hidden rounded-lg mb-4 border border-white/10 bg-zinc-900 w-full h-48 relative">
+            <img src="Cert1SC.png" alt="Information Technology Specialist in Python" class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition duration-500" onerror="this.style.display='none'">
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-400 transition">Information Technology Specialist in Python</h3>
+          <p class="text-xs text-gray-500 flex items-center gap-1.5 mt-auto">
+            Clicking this will open in a new tab <i class="fas fa-external-link-alt text-[10px]"></i>
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 max-w-6xl mx-auto fade-in">
+      
+      <!-- Connect With Me Box -->
+      <div class="bg-[#121212] border border-white/5 rounded-2xl p-8 md:p-12 mb-12">
+        <h3 class="text-2xl font-bold text-white mb-8 text-center">Connect With Me</h3>
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <!-- Facebook -->
+          <a href="https://facebook.com" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-blue-500/50 transition group">
+            <i class="fab fa-facebook text-2xl text-gray-400 group-hover:text-blue-500 mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">Facebook</span>
+          </a>
+          
+          <!-- Messenger -->
+          <a href="https://m.me/" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-blue-500/50 transition group">
+            <i class="fab fa-facebook-messenger text-2xl text-gray-400 group-hover:text-blue-500 mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">Messenger</span>
+          </a>
+          
+          <!-- Instagram -->
+          <a href="https://instagram.com" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-pink-500/50 transition group">
+            <i class="fab fa-instagram text-2xl text-gray-400 group-hover:text-pink-500 mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">Instagram</span>
+          </a>
+          
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-blue-600/50 transition group">
+            <i class="fab fa-linkedin text-2xl text-gray-400 group-hover:text-blue-600 mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">LinkedIn</span>
+          </a>
+          
+          <!-- GitHub -->
+          <a href="https://github.com" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-white/50 transition group">
+            <i class="fab fa-github text-2xl text-gray-400 group-hover:text-white mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">GitHub</span>
+          </a>
+          
+          <!-- Discord -->
+          <a href="https://discord.com" target="_blank" class="flex flex-col items-center justify-center p-6 bg-[#1a1a1a] border border-white/5 rounded-xl hover:bg-white/5 hover:border-indigo-500/50 transition group">
+            <i class="fab fa-discord text-2xl text-gray-400 group-hover:text-indigo-500 mb-3 transition"></i>
+            <span class="text-sm text-gray-400 group-hover:text-gray-200 transition">Discord</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Get In Touch Form -->
+      <div class="bg-[#121212] border border-white/5 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row gap-12">
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
+          <p class="text-gray-400 mb-8">Have a data project in mind or want to collaborate? Feel free to reach out!</p>
+          
+          <div class="space-y-6">
+            <div class="flex items-center gap-4 text-gray-300">
+              <div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-blue-500">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <div class="text-sm text-gray-500 uppercase">Location</div>
+                <div>Santa Maria, Philippines</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 text-gray-300">
+              <div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-blue-500">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <div class="text-sm text-gray-500 uppercase">Email</div>
+                <div>ugale.eram@gmail.com</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="md:w-1/2">
+          <form class="flex flex-col gap-4" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Your Name" class="bg-[#0a0a0a] border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 transition">
+            <input type="email" placeholder="Your Email" class="bg-[#0a0a0a] border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 transition">
+            <textarea rows="4" placeholder="Your Message" class="bg-[#0a0a0a] border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-500 transition resize-none"></textarea>
+            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-lg transition mt-2">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 text-center text-gray-500 text-sm fade-in">
+      <p class="mb-2 italic text-gray-400">"Data is the new oil, but only if you know how to refine it."</p>
+      <p>&copy; 2026 Eram Paulo S. Ugale. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(element => {
+      observer.observe(element);
+    });
+
+    const mouseGlow = document.getElementById('mouse-glow');
+    window.addEventListener('mousemove', (e) => {
+      const clientX = e.clientX;
+      const clientY = e.clientY;
+      mouseGlow.style.background = `radial-gradient(600px circle at ${clientX}px ${clientY}px, rgba(255, 255, 255, 0.04), transparent 40%)`;
+    });
+  </script>
+</body>
+</html>
